@@ -1,19 +1,19 @@
 
 <x-app-layout>
 
-    <div class="min-h-screen bg-slate-100 dark:bg-slate-950">
+    <div class="min-h-screen bg-red-900 dark:bg-slate-950">
 
         <div class="flex">
 
             <!-- Sidebar -->
-            <aside class="w-64 min-h-screen bg-slate-900 text-white hidden md:block">
+           <aside class="w-64 min-h-screen bg-red-950 text-white block shrink-0">
 
                 <div class="p-6 border-b border-slate-700">
                     <h1 class="text-2xl font-bold text-cyan-400">
-                        Product<span class="text-white">Pro</span>
+                        Product<span class="text-white"><br>Management</span>
                     </h1>
                     <p class="text-xs text-slate-400 mt-1">
-                        Management System
+                         
                     </p>
                 </div>
 
@@ -25,23 +25,23 @@
                     </a>
 
                     <a href="{{ route('products.index') }}"
-                       class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-800">
+                       class="flex items-center gap-3 p-3 mt-10 rounded-lg hover:bg-slate-800">
                         <span>📦</span> Products
                     </a>
 
-                    <a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-800">
+                    <a href="#" class="flex items-center gap-3 p-3 mt-10 rounded-lg hover:bg-slate-800">
                         <span>📁</span> Categories
                     </a>
 
-                    <a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-800">
+                    <a href="#" class="flex items-center gap-3 p-3 mt-10 rounded-lg hover:bg-slate-800">
                         <span>🏢</span> Suppliers
                     </a>
 
-                    <a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-800">
+                    <a href="#" class="flex items-center gap-3 p-3 mt-10 rounded-lg hover:bg-slate-800">
                         <span>👥</span> Customers
                     </a>
 
-                    <a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-800">
+                    <a href="#" class="flex items-center gap-3 p-3 mt-10 rounded-lg hover:bg-slate-800">
                         <span>📊</span> Reports
                     </a>
 
